@@ -1,33 +1,22 @@
-<a href="https://kenzabelaloui.netlify.app/">
-  <img src="./plan-metro.svg" width="100%" alt="Plan de métro animé de mes projets : ligne Data, ligne IA, ligne Web et apps. Les stations sont détaillées ci-dessous.">
-</a>
+<p align="center">
+<a href="https://kenzabelaloui.netlify.app/"><img src="./plan-metro.svg" width="100%" alt="Plan de métro animé des projets de Kenza Belaloui, Dev Data et IA à Paris. Trois lignes : Data, IA, Web et apps."></a>
+</p>
 
-**Bienvenue à bord, moi c'est Kenza.** Je relie les données, les modèles et les interfaces. Ici, chaque ligne est une spécialité et chaque station un projet à visiter.
+<p align="center">
+<a href="https://github.com/Kenza-Belaloui/geographie_musicale"><img src="./station-geographie.svg" width="410" alt="Géographie musicale : pipeline ETL et dashboards sur les tendances musicales mondiales"></a>
+<a href="https://github.com/Kenza-Belaloui/FraudShield"><img src="./station-fraudshield.svg" width="410" alt="FraudShield : détection de fraude financière par Machine Learning"></a>
+<a href="https://github.com/Kenza-Belaloui/credit-path"><img src="./station-credit-path.svg" width="410" alt="credit-path : simulateur de crédit avec IA conversationnelle"></a>
+<a href="https://github.com/Kenza-Belaloui/reviews-ai-platform"><img src="./station-reviews.svg" width="410" alt="reviews-ai-platform : plateforme SaaS d’analyse d’avis clients"></a>
+<a href="https://github.com/Kenza-Belaloui/Quick-Liv"><img src="./station-quickliv.svg" width="410" alt="Quick-Liv : application mobile de commande et de livraison"></a>
+<a href="https://github.com/Kenza-Belaloui/Agence-immobiliere"><img src="./station-agence.svg" width="410" alt="Agence immobilière : logiciel de gestion en Java Swing"></a>
+</p>
 
-### <img src="./ligne-data.svg" height="26" align="top" alt="D"> Ligne Data
+<p align="center">
+<img src="./rame-technos.svg" width="100%" alt="Technologies. Data : Python, Pandas, SQL, MongoDB, Tableau, ETL. IA : scikit-learn, FastAPI, Docker, clustering, NumPy, Llama 3. Web et apps : React, Vue, Laravel, Express, Flutter, Java.">
+</p>
 
-**[Géographie musicale](https://github.com/Kenza-Belaloui/geographie_musicale)** : un pipeline ETL et des dashboards pour suivre les tendances musicales mondiales.<br>
-**[KMeans](https://github.com/Kenza-Belaloui/KMeans)** : des profils de clients révélés par clustering. *Correspondance ligne IA.*
-
-À bord : `Python` `Pandas` `SQL` `MongoDB` `Tableau`
-
-### <img src="./ligne-ia.svg" height="26" align="top" alt="A"> Ligne IA
-
-**[FraudShield](https://github.com/Kenza-Belaloui/FraudShield)** : la détection de fraude financière, du modèle au tableau de bord. *Correspondance toutes lignes.*<br>
-**[credit-path](https://github.com/Kenza-Belaloui/credit-path)** : un simulateur de crédit qui explique sa décision et répond aux questions. *Correspondance ligne Web.*
-
-À bord : `scikit-learn` `Random Forest` `FastAPI` `Docker`
-
-### <img src="./ligne-web.svg" height="26" align="top" alt="W"> Ligne Web et apps
-
-**[reviews-ai-platform](https://github.com/Kenza-Belaloui/reviews-ai-platform)** : une plateforme SaaS qui analyse les avis clients.<br>
-**[Quick-Liv](https://github.com/Kenza-Belaloui/Quick-Liv)** : une app mobile de commande et de livraison, réalisée en équipe.<br>
-**[Agence immobilière](https://github.com/Kenza-Belaloui/Agence-immobiliere)** : un logiciel de gestion complet pour le bureau.
-
-À bord : `React` `Vue` `Laravel` `Express` `Flutter` `Java`
-
-### Sorties
-
-<a href="https://kenzabelaloui.netlify.app/"><img src="./sortie-portfolio.svg" height="48" alt="Portfolio"></a>
-<a href="https://www.linkedin.com/in/kenza-belaloui-865476388/"><img src="./sortie-linkedin.svg" height="48" alt="LinkedIn"></a>
-<a href="mailto:kenzabelaloui6@gmail.com"><img src="./sortie-email.svg" height="48" alt="Email"></a>
+<p align="center">
+<a href="https://kenzabelaloui.netlify.app/"><img src="./sortie-portfolio.svg" width="270" alt="Portfolio"></a>
+<a href="https://www.linkedin.com/in/kenza-belaloui-865476388/"><img src="./sortie-linkedin.svg" width="270" alt="LinkedIn"></a>
+<a href="mailto:kenzabelaloui6@gmail.com"><img src="./sortie-email.svg" width="270" alt="Email"></a>
+</p>
