@@ -1,22 +1,33 @@
-# Bonjour, je suis Kenza 👋
+<a href="https://kenzabelaloui.netlify.app/">
+  <img src="./plan-metro.svg" width="100%" alt="Plan de métro animé de mes projets : ligne Data, ligne IA, ligne Web et apps. Les stations sont détaillées ci-dessous.">
+</a>
 
-**Dev Data & IA, basée à Paris**
+**Bienvenue à bord, moi c'est Kenza.** Je relie les données, les modèles et les interfaces. Ici, chaque ligne est une spécialité et chaque station un projet à visiter.
 
-Je construis des applications de bout en bout, du pipeline de données au modèle de Machine Learning, jusqu'à l'interface.
+### <img src="./ligne-data.svg" height="26" align="top" alt="D"> Ligne Data
 
-## Projets phares
+**[Géographie musicale](https://github.com/Kenza-Belaloui/geographie_musicale)** : un pipeline ETL et des dashboards pour suivre les tendances musicales mondiales.<br>
+**[KMeans](https://github.com/Kenza-Belaloui/KMeans)** : des profils de clients révélés par clustering. *Correspondance ligne IA.*
 
-- **[FraudShield](https://github.com/Kenza-Belaloui/FraudShield)** : détection de fraude financière par Machine Learning (microservice Python, Docker)
-- **[CREDIT-PATH](https://github.com/Kenza-Belaloui/credit-path)** : simulation de crédit avec Machine Learning et IA conversationnelle
-- **[reviews-ai-platform](https://github.com/Kenza-Belaloui/reviews-ai-platform)** : plateforme SaaS d'analyse d'avis clients (Laravel, Vue.js)
-- **[geographie_musicale](https://github.com/Kenza-Belaloui/geographie_musicale)** : pipeline ETL et dashboards sur les tendances musicales
+À bord : `Python` `Pandas` `SQL` `MongoDB` `Tableau`
 
-## Compétences
+### <img src="./ligne-ia.svg" height="26" align="top" alt="A"> Ligne IA
 
-- **Data et IA** : Python, Pandas, scikit-learn, ETL, Tableau
-- **Web** : React, Laravel, Express, API REST
-- **Bases de données** : MySQL, SQLite, MongoDB
+**[FraudShield](https://github.com/Kenza-Belaloui/FraudShield)** : la détection de fraude financière, du modèle au tableau de bord. *Correspondance toutes lignes.*<br>
+**[credit-path](https://github.com/Kenza-Belaloui/credit-path)** : un simulateur de crédit qui explique sa décision et répond aux questions. *Correspondance ligne Web.*
 
-## Contact
+À bord : `scikit-learn` `Random Forest` `FastAPI` `Docker`
 
-[Portfolio](https://kenzabelaloui.netlify.app/) · [LinkedIn](https://www.linkedin.com/in/kenza-belaloui-865476388/) · [Email](mailto:kenzabelaloui6@gmail.com)
+### <img src="./ligne-web.svg" height="26" align="top" alt="W"> Ligne Web et apps
+
+**[reviews-ai-platform](https://github.com/Kenza-Belaloui/reviews-ai-platform)** : une plateforme SaaS qui analyse les avis clients.<br>
+**[Quick-Liv](https://github.com/Kenza-Belaloui/Quick-Liv)** : une app mobile de commande et de livraison, réalisée en équipe.<br>
+**[Agence immobilière](https://github.com/Kenza-Belaloui/Agence-immobiliere)** : un logiciel de gestion complet pour le bureau.
+
+À bord : `React` `Vue` `Laravel` `Express` `Flutter` `Java`
+
+### Sorties
+
+<a href="https://kenzabelaloui.netlify.app/"><img src="./sortie-portfolio.svg" height="48" alt="Portfolio"></a>
+<a href="https://www.linkedin.com/in/kenza-belaloui-865476388/"><img src="./sortie-linkedin.svg" height="48" alt="LinkedIn"></a>
+<a href="mailto:kenzabelaloui6@gmail.com"><img src="./sortie-email.svg" height="48" alt="Email"></a>
