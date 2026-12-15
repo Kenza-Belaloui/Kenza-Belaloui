@@ -1,22 +1,16 @@
-<p align="center">
-<a href="https://kenzabelaloui.netlify.app/"><img src="./plan-metro.svg" width="100%" alt="Plan de métro animé des projets de Kenza Belaloui, Dev Data et IA à Paris. Trois lignes : Data, IA, Web et apps."></a>
-</p>
+<picture><source media="(prefers-color-scheme: light)" srcset="./img/nom-light.svg"><img src="./img/nom-dark.svg" width="100%" alt="Kenza, écrit avec des points de données. Dev Data et IA à Paris. Je pars de données en vrac, j’en fais des applications utiles."></picture>
 
-<p align="center">
-<a href="https://github.com/Kenza-Belaloui/geographie_musicale"><img src="./station-geographie.svg" width="410" alt="Géographie musicale : pipeline ETL et dashboards sur les tendances musicales mondiales"></a>
-<a href="https://github.com/Kenza-Belaloui/FraudShield"><img src="./station-fraudshield.svg" width="410" alt="FraudShield : détection de fraude financière par Machine Learning"></a>
-<a href="https://github.com/Kenza-Belaloui/credit-path"><img src="./station-credit-path.svg" width="410" alt="credit-path : simulateur de crédit avec IA conversationnelle"></a>
-<a href="https://github.com/Kenza-Belaloui/reviews-ai-platform"><img src="./station-reviews.svg" width="410" alt="reviews-ai-platform : plateforme SaaS d’analyse d’avis clients"></a>
-<a href="https://github.com/Kenza-Belaloui/Quick-Liv"><img src="./station-quickliv.svg" width="410" alt="Quick-Liv : application mobile de commande et de livraison"></a>
-<a href="https://github.com/Kenza-Belaloui/Agence-immobiliere"><img src="./station-agence.svg" width="410" alt="Agence immobilière : logiciel de gestion en Java Swing"></a>
-</p>
+<br>
 
-<p align="center">
-<img src="./rame-technos.svg" width="100%" alt="Technologies. Data : Python, Pandas, SQL, MongoDB, Tableau, ETL. IA : scikit-learn, FastAPI, Docker, clustering, NumPy, Llama 3. Web et apps : React, Vue, Laravel, Express, Flutter, Java.">
-</p>
+<a href="https://github.com/Kenza-Belaloui/geographie_musicale"><picture><source media="(prefers-color-scheme: light)" srcset="./img/geo-light.svg"><img src="./img/geo-dark.svg" width="100%" alt="Géographie musicale : Ce que le monde écoute, en dashboards"></picture></a>
+<a href="https://github.com/Kenza-Belaloui/FraudShield"><picture><source media="(prefers-color-scheme: light)" srcset="./img/fraud-light.svg"><img src="./img/fraud-dark.svg" width="100%" alt="FraudShield : Repère la transaction qui cloche"></picture></a>
+<a href="https://github.com/Kenza-Belaloui/credit-path"><picture><source media="(prefers-color-scheme: light)" srcset="./img/credit-light.svg"><img src="./img/credit-dark.svg" width="100%" alt="credit-path : Simule un crédit et explique la décision"></picture></a>
+<a href="https://github.com/Kenza-Belaloui/reviews-ai-platform"><picture><source media="(prefers-color-scheme: light)" srcset="./img/avis-light.svg"><img src="./img/avis-dark.svg" width="100%" alt="reviews-ai-platform : Lit le sentiment des avis clients"></picture></a>
+<a href="https://github.com/Kenza-Belaloui/Quick-Liv"><picture><source media="(prefers-color-scheme: light)" srcset="./img/liv-light.svg"><img src="./img/liv-dark.svg" width="100%" alt="Quick-Liv : Les courses livrées depuis le mobile"></picture></a>
+<a href="https://github.com/Kenza-Belaloui/Agence-immobiliere"><picture><source media="(prefers-color-scheme: light)" srcset="./img/agence-light.svg"><img src="./img/agence-dark.svg" width="100%" alt="Agence immobilière : Toute une agence dans un logiciel"></picture></a>
 
-<p align="center">
-<a href="https://kenzabelaloui.netlify.app/"><img src="./sortie-portfolio.svg" width="270" alt="Portfolio"></a>
-<a href="https://www.linkedin.com/in/kenza-belaloui-865476388/"><img src="./sortie-linkedin.svg" width="270" alt="LinkedIn"></a>
-<a href="mailto:kenzabelaloui6@gmail.com"><img src="./sortie-email.svg" width="270" alt="Email"></a>
-</p>
+<br>
+
+<a href="https://kenzabelaloui.netlify.app/"><picture><source media="(prefers-color-scheme: light)" srcset="./img/portfolio-light.svg"><img src="./img/portfolio-dark.svg" width="150" alt="Portfolio"></picture></a>
+<a href="https://www.linkedin.com/in/kenza-belaloui-865476388/"><picture><source media="(prefers-color-scheme: light)" srcset="./img/linkedin-light.svg"><img src="./img/linkedin-dark.svg" width="142" alt="LinkedIn"></picture></a>
+<a href="mailto:kenzabelaloui6@gmail.com"><picture><source media="(prefers-color-scheme: light)" srcset="./img/email-light.svg"><img src="./img/email-dark.svg" width="104" alt="Email"></picture></a>
